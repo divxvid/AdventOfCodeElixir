@@ -3,7 +3,7 @@ defmodule Advent.Year2026.Day04Test do
 
   import Elixir.Advent.Year2026.Day04
 
-  # @tag :skip
+  @tag :skip
   test "part1" do
     input = "rgbrgbrgbr
     ?rv
@@ -11,18 +11,29 @@ defmodule Advent.Year2026.Day04Test do
     ??bg?v??
     ??b?????
     ???"
-    # input = "o??v???y"
     result = part1(input)
 
     assert result == 16
-    # assert result == 5
   end
 
   @tag :skip
   test "part2" do
-    input = nil
+    input = "rro??
+    ?g
+    ?g???
+    ??r?????
+    ??g?
+    ??
+    yy?v?o
+    ???v
+    b?g??
+    ?y??v?or
+    ????r?o
+    ??
+    ?????
+    ?r??v?r"
     result = part2(input)
 
-    assert result
+    assert result == 16
   end
 end

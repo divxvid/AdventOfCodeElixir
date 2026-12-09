@@ -7,7 +7,12 @@ defmodule Advent.Year2026.Day04 do
   end
 
   def part2(args) do
-    args
+    barcode =
+      String.split(args, "\n", trim: true)
+      |> Stream.map(&String.trim/1)
+      |> Enum.join()
+
+    process_one(barcode)
   end
 
   defp process_one(barcode) do
