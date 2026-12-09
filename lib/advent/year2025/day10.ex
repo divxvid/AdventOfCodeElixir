@@ -1,5 +1,6 @@
 defmodule Advent.Year2025.Day10 do
-  require Dantzig.Problem, as: Problem
+  # require Dantzig.Problem, as: Problem
+  alias Dantzig.Problem
 
   def part1(args) do
     parse(args)
