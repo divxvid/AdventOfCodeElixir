@@ -1,5 +1,5 @@
 defmodule Mix.Tasks.Advent.Generate.Day do
-  import Igniter.Mix.Task
+  use Igniter.Mix.Task
 
   @example "mix advent.generate.day 1 2024"
 
